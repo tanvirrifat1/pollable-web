@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="lg-a" x1="0" y1="2" x2="20" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a5b4fc"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="lg-b" x1="20" y1="2" x2="40" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f9a8d4"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="lg-c" x1="0" y1="18" x2="20" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="lg-d" x1="20" y1="18" x2="40" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f0abfc"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 2)">
+    <path d="M19 2H10C5.6 2 2 5.6 2 10v5h17V2Z" fill="url(#lg-a)"/>
+    <path d="M21 2h9c4.4 0 8 3.6 8 8v5H21V2Z" fill="url(#lg-b)"/>
+    <path d="M2 17h17v13h-9l-6 5v-6.5C2.8 27 2 25 2 23v-6Z" fill="url(#lg-c)"/>
+    <path d="M21 17h17v6c0 3.9-3.1 7-7 7H21V17Z" fill="url(#lg-d)"/>
+  </g>
+</svg>
